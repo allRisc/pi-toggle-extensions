@@ -13,11 +13,6 @@ A collection of four useful extensions for [Pi](https://pi.dev) that provide tog
 
 ## Installation
 
-### From npm (when published)
-```bash
-pi install npm:pi-toggle-extensions@latest
-```
-
 ### From GitHub
 ```bash
 pi install git:github.com/YOUR_USERNAME/pi-toggle-extensions@main
